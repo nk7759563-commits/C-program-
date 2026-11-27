@@ -12,7 +12,7 @@ int main()
 		scanf("%d",&a[i]);
 		sum=sum+a[i];
 	}
-	avg=(flost)sum/n;
+	avg=(float)sum/n;
 
 printf("Average =%.2f",avg);
 return 0;
