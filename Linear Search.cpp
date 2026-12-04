@@ -14,13 +14,14 @@ int main()
 		for(i=0;i<n;i++){
 			if(arr[i]==key){
 				printf("Elements found at position%d\n",i+1);
-			} 
+			
 			found=1;
 			break;
 		}
+		}
 		if(found==0)
 		{
-			printf("Elements not found%d\n");
+			printf("Element not found%d\n");
 		}
 		return 0;
 }
