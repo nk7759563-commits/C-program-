@@ -20,11 +20,12 @@ int main()
 				a[j+1]=temp;
 			}
 		}
+  }
 		printf("Sorted array:\n");
 		for(i=0;i<n;i++){
 			printf("%d", a[i]);
 		}
-	}
+	
 	return 0;
 	
 }
